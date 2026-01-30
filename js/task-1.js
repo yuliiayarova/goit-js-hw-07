@@ -3,7 +3,7 @@ console.log('🚀 ~ Number of categories:', itemsEl.length);
 
 itemsEl.forEach(item => {
   const heading = item.querySelector('h2').textContent;
-  const elements = item.querySelectorAll('ul li').length;
+  const elements = item.querySelectorAll('li').length;
   console.log('🚀 ~ Category:', heading);
   console.log('🚀 ~ Elements:', elements);
 });
